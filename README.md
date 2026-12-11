@@ -1,6 +1,6 @@
-# Eule - Movie Tracking and Review Platform
+# MovieBox - Movie Tracking and Review Platform
 
-Eule is a Django-based movie tracking application developed as a school project. It combines a server-rendered interface with REST endpoints for managing movies, reviews, watchlists, and personal memory notes.
+MovieBox is a Django-based movie tracking application developed as a school project. It combines a server-rendered interface with REST endpoints for managing movies, reviews, watchlists, and personal memory notes. The memory-note feature uses the **Memory Capsule** interface.
 
 ## Features
 
