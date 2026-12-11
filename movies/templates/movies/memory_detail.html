@@ -1,0 +1,33 @@
+{% extends "movies/base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card shadow-lg">
+        <div class="card-body">
+            <!-- Display the note title with fallback text if empty -->
+            <h1 class="card-title">{{ memory.note_title|default:"No title available" }}</h1>
+
+            {% if memory.movie and memory.movie.poster %}
+            <img src="{{ memory.movie.poster.url }}" class="img-fluid rounded my-3" alt="{{ memory.movie.title }}">
+            {% endif %}
+
+            <p class="text-muted">
+                🕒 <strong>Unlocked on:</strong> {{ memory.unlock_on }}
+            </p>
+
+            {% if memory.movie %}
+            <p>
+                🎬 <strong>Related Movie:</strong> {{ memory.movie.title }}
+            </p>
+            {% endif %}
+
+            <hr>
+
+            <!-- Display note body with fallback text if empty -->
+            <p class="fs-5">{{ memory.note_body|default:"No content available for this note." }}</p>
+
+            <a href="{% url 'home' %}" class="btn btn-dark mt-4">⬅️ Back to Memories</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
